@@ -2,7 +2,7 @@
 
 I'm Azelf, a Dutch-Ukrainian software developer based in the Netherlands.
 
-I've been programming since I was 14, and I'm currently 18. I'm mostly interested in low-level systems programming, kernel development, and security research, particularly red teaming.
+I've been programming since I was 14. I'm mostly interested in low-level systems programming, kernel development, and security research, particularly red teaming.
 
 ### A bit about me
 
